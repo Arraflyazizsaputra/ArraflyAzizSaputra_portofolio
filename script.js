@@ -218,7 +218,7 @@ const typedElement = document.getElementById('typed-text');
 const wordsToType = [
     'Web Development Modern',
     'Desain UI/UX Ramah Pengguna',
-    'Full-Stack CodeIgniter',
+    'Front-end',
     'Jaringan CISCO',
     'Penggemar Lagu Taylor Swift'
 ];
