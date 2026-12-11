@@ -20,7 +20,7 @@
     <meta name="description"
         content="Portfolio personal branding Senior Frontend Developer & UI/UX Designer. Responsif, interaktif, canggih dan menyala.">
     <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e3000e'><path d='M12 2L10.5 6.5L7 5L9 9L5 10.5L9 12L7 16L10.5 14.5L12 19L13.5 14.5L17 16L15 12L19 10.5L15 9L17 5L13.5 6.5Z'/></svg>">
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e3000e'%3E%3Cpath d='M12 2L10.5 6.5L7 5L9 9L5 10.5L9 12L7 16L10.5 14.5L12 19L13.5 14.5L17 16L15 12L19 10.5L15 9L17 5L13.5 6.5Z'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
 
@@ -165,31 +165,15 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 md:h-20">
 
-                <!-- Logo with AAS Emblem -->
-                <a href="#beranda" class="flex items-center gap-3 group">
-                    <div
-                        class="relative w-11 h-11 rounded-xl bg-gradient-to-br from-spidey-crimson via-[#b91c1c] to-spidey-darkred flex items-center justify-center shadow-lg shadow-spidey-red/50 group-hover:shadow-spidey-crimson/80 group-hover:scale-105 transition-all duration-300 border-2 border-red-400/50 overflow-hidden">
-                        <!-- Spider Web Overlay Background -->
-                        <div
-                            class="absolute inset-0 bg-[radial-gradient(#ffffff18_1px,transparent_1px)] [background-size:6px_6px] pointer-events-none">
-                        </div>
-                        <!-- Monogram Typography "AAS" -->
-                        <span
-                            class="relative z-10 font-black tracking-tighter text-white font-comic text-[15px] sm:text-base flex items-center justify-center select-none group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
-                            A<span class="text-spidey-gold text-spidey-glow">A</span>S
-                        </span>
-                        <!-- Corner Tech Glowing Accent -->
-                        <span
-                            class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-spidey-gold rounded-full border-2 border-[#05070d] animate-ping"></span>
-                        <span
-                            class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-spidey-gold rounded-full border border-[#05070d]"></span>
-                    </div>
+                <!-- Brand Title -->
+                <a href="#beranda" class="flex items-center group">
                     <div class="flex flex-col">
-                        <span class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">
+                        <span
+                            class="text-sm sm:text-lg font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">
                             ARRAFLY AZ<span class="text-spidey-crimson text-spidey-glow">IZ SAPUTRA</span>
                         </span>
                         <span
-                            class="text-[10px] font uppercase tracking-widest text-spidey-crimson dark:text-spidey-gold font-comic">PERSONAL
+                            class="text-[9px] sm:text-[10px] font uppercase tracking-widest text-spidey-crimson dark:text-spidey-gold font-comic">PERSONAL
                             WEBSITE</span>
                     </div>
                 </a>
@@ -216,13 +200,14 @@
                         class="nav-link px-3 py-2 text-slate-700 hover:text-spidey-crimson dark:text-gray-300 dark:hover:text-spidey-crimson transition-colors">Kontak</a>
 
                     <!-- Web Sound SFX Toggle -->
-                    <button id="sfx-toggle" title="Bunyi Efek Jaring Spider-Man (THWIP!)"
+                    <button id="sfx-toggle" type="button" aria-label="Toggle Efek Suara"
+                        title="Bunyi Efek Jaring Spider-Man (THWIP!)"
                         class="ml-2 p-2.5 rounded-xl bg-red-50 hover:bg-red-100 dark:bg-red-950/40 dark:hover:bg-red-900/50 text-spidey-crimson border border-red-200 dark:border-red-800/40 transition-all duration-300 hover:scale-105">
                         <i data-lucide="volume-2" id="sfx-icon" class="w-4 h-4"></i>
                     </button>
 
                     <!-- Dark / Light Mode Toggle Button (Desktop) -->
-                    <button id="theme-toggle-btn" aria-label="Toggle Theme"
+                    <button id="theme-toggle-btn" type="button" aria-label="Toggle Theme"
                         class="ml-2 p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-gray-900/60 dark:hover:bg-gray-800/80 border border-slate-300 dark:border-yellow-500/30 transition-all duration-300 hover:scale-105">
                         <span class="theme-sun-icon flex items-center justify-center text-spidey-gold">
                             <i data-lucide="sun" class="w-4 h-4"></i>
@@ -235,7 +220,7 @@
 
                 <!-- Mobile Action Buttons (Hamburger & Dark Mode) -->
                 <div class="flex items-center gap-2 lg:hidden">
-                    <button id="theme-toggle-mobile" aria-label="Toggle Theme"
+                    <button id="theme-toggle-mobile" type="button" aria-label="Toggle Theme"
                         class="p-2.5 rounded-xl bg-slate-100 dark:bg-gray-900/60 border border-slate-300 dark:border-yellow-500/30">
                         <span class="theme-sun-icon flex items-center justify-center text-spidey-gold">
                             <i data-lucide="sun" class="w-4 h-4"></i>
@@ -294,7 +279,7 @@
                 </a>
                 <a href="#pengalaman"
                     class="mobile-link flex items-center gap-3 px-4 py-3 rounded-xl text-slate-700 dark:text-gray-200 hover:bg-red-50 dark:hover:bg-red-950/40 hover:text-spidey-crimson transition-all">
-                    Pengalaman & Sertifikat
+                    Pengalaman &amp; Sertifikat
                 </a>
                 <a href="#proyek"
                     class="mobile-link flex items-center gap-3 px-4 py-3 rounded-xl text-slate-700 dark:text-gray-200 hover:bg-red-50 dark:hover:bg-red-950/40 hover:text-spidey-crimson transition-all">
@@ -302,7 +287,7 @@
                 </a>
                 <a href="#galeri"
                     class="mobile-link flex items-center gap-3 px-4 py-3 rounded-xl text-slate-700 dark:text-gray-200 hover:bg-red-50 dark:hover:bg-red-950/40 hover:text-spidey-crimson transition-all">
-                    Galeri & Moment
+                    Galeri &amp; Moment
                 </a>
                 <a href="#musik"
                     class="mobile-link flex items-center gap-3 px-4 py-3 rounded-xl text-slate-700 dark:text-gray-200 hover:bg-red-50 dark:hover:bg-red-950/40 hover:text-spidey-crimson transition-all">
@@ -382,12 +367,12 @@
                     <!-- Spidey Badge Row with Spider-Sense Status -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 mb-6">
                         <div
-                            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-100 dark:bg-red-950/60 border border-red-300 dark:border-red-700/50 text-spidey-crimson text-sm shadow-sm animate-fade-in-up">
-                            <span class="w-2.5 h-2.5 rounded-full bg-spidey-crimson animate-ping"></span>
+                            class="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-red-100 dark:bg-red-950/60 border border-red-300 dark:border-red-700/50 text-spidey-crimson text-xs sm:text-sm shadow-sm animate-fade-in-up">
+                            <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-spidey-crimson animate-ping"></span>
                             <span
-                                class="font-comic text-spidey-crimson dark:text-spidey-gold text-base tracking-wider">PERSONAL
+                                class="font-comic text-spidey-crimson dark:text-spidey-gold text-xs sm:text-sm tracking-wider">PERSONAL
                                 BRANDING</span>
-                            <span class="text-xs text-slate-600 dark:text-gray-300 font-semibold">Website
+                            <span class="text-[11px] sm:text-xs text-slate-600 dark:text-gray-300 font-semibold">Website
                                 Portfolio</span>
                         </div>
 
@@ -395,7 +380,7 @@
 
                     <!-- Main Headline (Tajam tanpa blur merah berlebihan) -->
                     <h1
-                        class="text-4xl sm:text-6xl xl:text-7xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-none mb-4">
+                        class="text-3xl sm:text-5xl xl:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-none mb-4">
                         Halo, Saya <br class="hidden sm:inline">
                         <span class="text-spidey-crimson text-spidey-glow">Arrafly Aziz Saputra</span>
                     </h1>
@@ -450,7 +435,8 @@
                         <div
                             class="p-2 sm:p-3.5 rounded-xl bg-white/90 dark:bg-red-950/30 backdrop-blur-md border border-slate-200 dark:border-white/10 text-center shadow-sm">
                             <p class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">10%</p>
-                            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5 font-medium">Komitmen & Passion
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5 font-medium">Komitmen &amp;
+                                Passion
                             </p>
                         </div>
                     </div>
@@ -909,7 +895,7 @@
                     Career
                 </span>
                 <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white">
-                    Pengalaman & <span class="text-spidey-crimson text-spidey-glow">Sertifikat</span>
+                    Pengalaman &amp; <span class="text-spidey-crimson text-spidey-glow">Sertifikat</span>
                 </h2>
                 <p class="mt-3 text-slate-600 dark:text-gray-400 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
                     Rekam jejak
@@ -926,7 +912,7 @@
                     <div>
                         <h3
                             class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                            Pengalaman Kerja & Organisasi
+                            Pengalaman Kerja &amp; Organisasi
                         </h3>
 
 
@@ -1040,6 +1026,7 @@
                                 PCL (Petugas Pendataan Lapangan) dalam Sensus Ekonomi BPS bertugas melakukan pencacahan
                                 langsung di wilayah kerja yang telah ditetapkan untuk mengumpulkan data kegiatan ekonomi
                                 dari berbagai unit usaha.
+                            </p>
                         </div>
 
                         <div class="pt-4 border-t border-slate-200/80 dark:border-white/10">
@@ -1076,11 +1063,13 @@
 
                     <!-- Slide Navigation Buttons (Desktop & Mobile) -->
                     <div class="flex items-center gap-2">
-                        <button id="cert-prev-btn" onclick="prevCertSlide()" aria-label="Sertifikat Sebelumnya"
+                        <button id="cert-prev-btn" type="button" onclick="prevCertSlide()"
+                            aria-label="Sertifikat Sebelumnya"
                             class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-100 hover:bg-spidey-crimson hover:text-white dark:bg-[#0b1426] dark:hover:bg-spidey-crimson border border-red-300 dark:border-red-900/50 text-slate-700 dark:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-105 active:scale-95">
                             <i data-lucide="chevron-left" class="w-5 h-5 pointer-events-none"></i>
                         </button>
-                        <button id="cert-next-btn" onclick="nextCertSlide()" aria-label="Sertifikat Selanjutnya"
+                        <button id="cert-next-btn" type="button" onclick="nextCertSlide()"
+                            aria-label="Sertifikat Selanjutnya"
                             class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-100 hover:bg-spidey-crimson hover:text-white dark:bg-[#0b1426] dark:hover:bg-spidey-crimson border border-red-300 dark:border-red-900/50 text-slate-700 dark:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-105 active:scale-95">
                             <i data-lucide="chevron-right" class="w-5 h-5 pointer-events-none"></i>
                         </button>
@@ -1138,6 +1127,7 @@
                                         <div class="aspect-[16/10] w-full overflow-hidden rounded-xl bg-slate-900 relative mb-4 border border-blue-500/30 group/img cursor-pointer"
                                             onclick="openCertLightbox(this)">
                                             <img src="assets/images/sertif1.jpeg"
+                                                alt="Sertifikat Accounting Uji Kompetensi"
                                                 class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500">
                                             <div
                                                 class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
@@ -1172,6 +1162,7 @@
                                             <span
                                                 class="text-[11px] font-bold text-green-600 dark:text-green-400 flex items-center gap-1">
                                                 <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> Terverifikasi
+                                            </span>
                                         </div>
                                     </div>
                                 </div>
@@ -1188,7 +1179,7 @@
                                         <!-- Container Foto Sertifikat -->
                                         <div class="aspect-[16/10] w-full overflow-hidden rounded-xl bg-slate-900 relative mb-4 border border-emerald-500/30 group/img cursor-pointer"
                                             onclick="openCertLightbox(this)">
-                                            <img src="assets/images/sertif2.jpeg"
+                                            <img src="assets/images/sertif2.jpeg" alt="Sertifikat PKL Staf BRImen"
                                                 class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500">
                                             <div
                                                 class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
@@ -1226,6 +1217,7 @@
                                         <span
                                             class="text-[11px] font-bold text-green-600 dark:text-green-400 flex items-center gap-1">
                                             <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> Terverifikasi
+                                        </span>
                                     </div>
                                 </div>
                             </div>
@@ -1242,6 +1234,7 @@
                                         <div class="aspect-[16/10] w-full overflow-hidden rounded-xl bg-slate-900 relative mb-4 border border-red-500/30 group/img cursor-pointer"
                                             onclick="openCertLightbox(this)">
                                             <img src="assets/images/serti3.jpeg"
+                                                alt="Sertifikat TOEFL Lentera Mandiri Group"
                                                 class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500">
                                             <div
                                                 class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
@@ -1278,7 +1271,7 @@
                                         <span
                                             class="text-[11px] font-bold text-green-600 dark:text-green-400 flex items-center gap-1">
                                             <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> Terverifikasi
-
+                                        </span>
                                     </div>
                                 </div>
                             </div>
@@ -1294,7 +1287,7 @@
                                         <!-- Container Foto Sertifikat -->
                                         <div class="aspect-[16/10] w-full overflow-hidden rounded-xl bg-slate-900 relative mb-4 border border-yellow-500/30 group/img cursor-pointer"
                                             onclick="openCertLightbox(this)">
-                                            <img src="assets/images/sertif4.png"
+                                            <img src="assets/images/sertif4.png" alt="Sertifikat Course HTML CISCO"
                                                 class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500">
                                             <div
                                                 class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
@@ -1352,7 +1345,7 @@
                                         <!-- Container Foto Sertifikat -->
                                         <div class="aspect-[16/10] w-full overflow-hidden rounded-xl bg-slate-900 relative mb-4 border border-yellow-500/30 group/img cursor-pointer"
                                             onclick="openCertLightbox(this)">
-                                            <img src="assets/images/sertif5.jpeg"
+                                            <img src="assets/images/sertif5.jpeg" alt="Sertifikat BPS Indonesia"
                                                 class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500">
                                             <div
                                                 class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
@@ -1660,7 +1653,7 @@
                     <span>GALLERY</span>
                 </div>
                 <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white">
-                    Galeri & <span class="text-spidey-crimson text-spidey-glow">Moment</span>
+                    Galeri &amp; <span class="text-spidey-crimson text-spidey-glow">Moment</span>
                 </h2>
 
                 <div
@@ -1689,11 +1682,13 @@
                         </div>
                         <!-- Nav Buttons -->
                         <div class="flex items-center gap-2.5">
-                            <button id="carousel-prev-btn" onclick="prevCarouselSlide()" aria-label="Slide Sebelumnya"
+                            <button id="carousel-prev-btn" type="button" onclick="prevCarouselSlide()"
+                                aria-label="Slide Sebelumnya"
                                 class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-spidey-crimson hover:text-white dark:bg-slate-800/90 dark:hover:bg-spidey-crimson border border-red-300 dark:border-red-800/60 text-slate-700 dark:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-105 active:scale-95">
                                 <i data-lucide="chevron-left" class="w-5 h-5 pointer-events-none"></i>
                             </button>
-                            <button id="carousel-next-btn" onclick="nextCarouselSlide()" aria-label="Slide Selanjutnya"
+                            <button id="carousel-next-btn" type="button" onclick="nextCarouselSlide()"
+                                aria-label="Slide Selanjutnya"
                                 class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-spidey-crimson hover:text-white dark:bg-slate-800/90 dark:hover:bg-spidey-crimson border border-red-300 dark:border-red-800/60 text-slate-700 dark:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-105 active:scale-95">
                                 <i data-lucide="chevron-right" class="w-5 h-5 pointer-events-none"></i>
                             </button>
@@ -1963,7 +1958,7 @@
          INTERACTIVE IMMERSIVE SPIDEY LIGHTBOX (PURE IMAGE VIEW ONLY - NO TEXT)
          ============================================================ -->
     <div id="lightbox-modal"
-        class="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl flex items-center justify-center p-3 sm:p-6 select-none overflow-hidden opacity-0 pointer-events-none transition-all duration-300"
+        class="fixed inset-0 z-[60] bg-black/95 backdrop-blur-2xl flex items-center justify-center p-3 sm:p-6 select-none overflow-hidden opacity-0 pointer-events-none transition-all duration-300"
         onclick="if(event.target === this) closeLightbox()">
 
         <!-- Ambient Glowing Spider-Sense Radial Aura behind Image -->
@@ -1974,25 +1969,26 @@
         <!-- Top Right Floating Action Controls -->
         <div class="absolute top-4 right-4 sm:top-6 sm:right-6 z-40 flex items-center gap-2.5 sm:gap-3">
             <!-- Zoom Toggle Button -->
-            <button onclick="toggleLightboxZoom(event)" aria-label="Zoom Gambar" title="Zoom In / Zoom Out"
+            <button type="button" onclick="toggleLightboxZoom(event)" aria-label="Zoom Gambar"
+                title="Zoom In / Zoom Out"
                 class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/60 hover:bg-spidey-crimson text-white/90 hover:text-white border border-red-500/40 hover:border-red-400 shadow-[0_0_20px_rgba(227,0,14,0.4)] backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95 flex items-center justify-center cursor-pointer">
                 <i id="lightbox-zoom-icon" data-lucide="zoom-in" class="w-5 h-5 pointer-events-none"></i>
             </button>
             <!-- Close Button -->
-            <button onclick="closeLightbox()" aria-label="Tutup Preview" title="Tutup"
+            <button type="button" onclick="closeLightbox()" aria-label="Tutup Preview" title="Tutup"
                 class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/60 hover:bg-spidey-crimson text-white/90 hover:text-white border border-red-500/40 hover:border-red-400 shadow-[0_0_20px_rgba(227,0,14,0.4)] backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95 flex items-center justify-center cursor-pointer">
                 <i data-lucide="x" class="w-5 h-5 pointer-events-none"></i>
             </button>
         </div>
 
         <!-- Floating Left Navigation Button -->
-        <button onclick="prevLightbox(event)" aria-label="Foto Sebelumnya" title="Foto Sebelumnya"
+        <button type="button" onclick="prevLightbox(event)" aria-label="Foto Sebelumnya" title="Foto Sebelumnya"
             class="absolute left-3 sm:left-7 top-1/2 -translate-y-1/2 z-40 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-black/70 hover:bg-spidey-crimson text-white border border-red-500/50 hover:border-red-400 shadow-[0_0_25px_rgba(227,0,14,0.6)] backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-90 flex items-center justify-center cursor-pointer">
             <i data-lucide="chevron-left" class="w-6 h-6 sm:w-7 sm:h-7 pointer-events-none"></i>
         </button>
 
         <!-- Floating Right Navigation Button -->
-        <button onclick="nextLightbox(event)" aria-label="Foto Selanjutnya" title="Foto Selanjutnya"
+        <button type="button" onclick="nextLightbox(event)" aria-label="Foto Selanjutnya" title="Foto Selanjutnya"
             class="absolute right-3 sm:right-7 top-1/2 -translate-y-1/2 z-40 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-black/70 hover:bg-spidey-crimson text-white border border-red-500/50 hover:border-red-400 shadow-[0_0_25px_rgba(227,0,14,0.6)] backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-90 flex items-center justify-center cursor-pointer">
             <i data-lucide="chevron-right" class="w-6 h-6 sm:w-7 sm:h-7 pointer-events-none"></i>
         </button>
@@ -2008,7 +2004,9 @@
                 <div class="web-corner-tr opacity-80 pointer-events-none"></div>
 
                 <!-- Image Itself (Pure Image Focus, Zero Text) -->
-                <img id="lightbox-img" src="" alt="Galeri Foto Arrafly"
+                <img id="lightbox-img"
+                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    alt="Galeri Foto Arrafly"
                     class="max-h-[78vh] sm:max-h-[84vh] w-auto max-w-full rounded-xl sm:rounded-2xl object-contain shadow-2xl transition-all duration-300 cursor-zoom-in"
                     onclick="toggleLightboxZoom(event)">
             </div>
@@ -2051,7 +2049,7 @@
         </div>
 
         <!-- Top Right Close Button -->
-        <button onclick="closeCertLightbox()" aria-label="Tutup Preview Sertifikat" title="Tutup (Esc)"
+        <button type="button" onclick="closeCertLightbox()" aria-label="Tutup Preview Sertifikat" title="Tutup (Esc)"
             class="absolute top-4 right-4 sm:top-6 sm:right-6 z-50 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/70 hover:bg-spidey-crimson text-white/90 hover:text-white border border-red-500/40 hover:border-red-400 shadow-[0_0_20px_rgba(227,0,14,0.5)] backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95 flex items-center justify-center cursor-pointer">
             <i data-lucide="x" class="w-6 h-6 pointer-events-none"></i>
         </button>
@@ -2077,7 +2075,9 @@
 
             <!-- Image View -->
             <div class="relative flex-1 bg-black/80 flex items-center justify-center p-2 sm:p-4 overflow-hidden">
-                <img id="cert-lightbox-img" src="" alt="Sertifikat"
+                <img id="cert-lightbox-img"
+                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    alt="Sertifikat"
                     class="max-h-[62vh] sm:max-h-[68vh] w-auto max-w-full object-contain rounded-xl shadow-2xl transition-transform duration-300">
             </div>
 
@@ -2173,7 +2173,7 @@
                         <div class="flex items-center gap-2 mb-1">
                             <span id="music-track-badge"
                                 class="inline-block px-2 sm:px-2.5 py-0.5 rounded-full bg-red-100 dark:bg-red-950/60 text-spidey-crimson text-[10px] sm:text-[11px] font-bold font-comic tracking-wider truncate">
-                                PUTAR LAGU INI SEKARANG 
+                                PUTAR LAGU INI SEKARANG
                             </span>
                         </div>
                         <h3 id="music-track-title"
@@ -2227,7 +2227,7 @@
                         <span class="text-[11px] sm:text-xs">Official Spotify Streaming Klik tombol play untuk
                             mulai</span>
                     </div>
-                   
+
                 </div>
             </div>
         </div>
@@ -2328,8 +2328,6 @@
                             class="font-bold text-slate-900 dark:text-white text-base group-hover:text-slate-600 dark:group-hover:text-gray-300 transition-colors">
                             GitHub</h4>
                         <p class="text-sm text-slate-500 dark:text-gray-400 truncate">github.com/Arraflyazizsaputra</p>
-                        <span
-                            class="text-[11px] text-slate-500 dark:text-gray-400 font-medium flex items-center gap-1.5 mt-0.5">
                     </div>
                     <div
                         class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 flex items-center justify-center text-slate-400 group-hover:text-white group-hover:border-slate-500/40 transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
@@ -2350,12 +2348,9 @@
 
                 <!-- Logo & Brand -->
                 <div class="flex items-center gap-3">
-                    <div
-                        class="w-9 h-9 rounded-lg bg-gradient-to-br from-spidey-crimson to-spidey-darkred flex items-center justify-center text-white font-black font-comic tracking-tighter text-xs shadow-md shadow-red-900/50 border border-red-500/40">
-                        A<span class="text-spidey-gold">A</span>S
-                    </div>
+
                     <span class="text-base font-extrabold text-white">
-                        <span class="text-spidey-crimson">•Arrafly Aziz Saputra</span>
+                        <span class="text-spidey-crimson">Arrafly Aziz Saputra</span>
                     </span>
                 </div>
 
@@ -2363,8 +2358,6 @@
                 <p class="text-xs text-center text-gray-400">
                     &copy; <span id="year-copy"></span> <strong class="text-gray-200">Dibuat Oleh Arrafly Aziz
                         Saputra</strong>.
-                    Terinspirasi
-                    oleh karakter Spider-Man milik MARVEL.
                 </p>
 
                 <!-- Back to Top Link -->
@@ -2381,7 +2374,7 @@
     <!-- ============================================================
          FLOATING BACK TO TOP BUTTON
          ============================================================ -->
-    <button id="back-to-top"
+    <button id="back-to-top" type="button"
         onclick="window.__smoothScrollTo ? window.__smoothScrollTo(0) : window.scrollTo({ top: 0, behavior: 'smooth' })"
         aria-label="Back to Top"
         class="fixed bottom-6 right-6 z-40 p-3.5 rounded-2xl bg-spidey-crimson hover:bg-red-600 text-white shadow-2xl shadow-spidey-crimson/80 border border-white/20 hover:scale-110 active:scale-95 transition-all">

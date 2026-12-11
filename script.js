@@ -484,39 +484,39 @@ window.addEventListener('scroll', () => {
 // 9. Gallery Data & Multi-Photo Lightbox Logic
 const galleryData = [
     {
-        src: 'assets/images/photo-1-almamater.jpg',
+        src: 'assets/images/g1.jpg',
         badge: 'MOMEN #1 • ALMAMATER',
-        title: 'Mahasiswa SI & Tech Leader 🎓',
+        title: 'Almamater Tercinta 🎓',
         desc: 'Arrafly Aziz Saputra — Bangga membawa almamater dan antusiasme tinggi dalam riset teknologi, pengembangan web modern, dan kepemimpinan tim.'
     },
     {
-        src: 'assets/images/photo-2-spideylaptop.jpg',
+        src: 'assets/images/g2.jpg',
         badge: 'MOMEN #2 • SPIDEY-DEV',
-        title: 'Spider-Dev Late Night Station 💻🕷️',
+        title: 'Mendesign 💻🕷️',
         desc: 'Fokus penuh merajut baris kode bersama laptop berstiker Spider-Man & Captain America. Menghabisi bug dengan presisi superhero!'
     },
     {
-        src: 'assets/images/photo-3-focus.jpg',
+        src: 'assets/images/g3.jpg',
         badge: 'MOMEN #3 • BRAINSTORMING',
-        title: 'Perancangan Konsep & UI/UX 🎨📝',
+        title: 'Nongkrong 🎨📝',
         desc: 'Merancang diagram alur, wireframe interaktif, dan pemecahan masalah dengan ketelitian tinggi sebelum proses koding dimulai.'
     },
     {
-        src: 'assets/images/photo-4-cafe.jpg',
+        src: 'assets/images/g4.jpg',
         badge: 'MOMEN #4 • NETWORKING',
-        title: 'Friendly Neighborhood Spirit ☕⚡',
+        title: 'Ngebakso ☕⚡',
         desc: 'Karakter ramah dan komunikatif dalam berdiskusi santai, bertukar ide inovatif, dan menjalin kolaborasi dengan sesama developer.'
     },
     {
-        src: 'assets/images/photo-5-batik.jpg',
+        src: 'assets/images/g5.jpg',
         badge: 'MOMEN #5 • FORMAL & KULTUR',
-        title: 'Dedikasi Profesional & Budaya Nusantara 🇮🇩',
+        title: 'Pelatihan Magang 🇮🇩',
         desc: 'Menjunjung tinggi etika profesional dan identitas budaya nusantara dalam setiap presentasi proyek dan forum resmi.'
     },
     {
-        src: 'assets/images/photo-6-outdoor.jpg',
+        src: 'assets/images/g6.jpg',
         badge: 'MOMEN #6 • EKSPLORASI',
-        title: 'Eksplorasi & Siap Tangguh Lapangan 🌐🚀',
+        title: 'HIMPUNAN Pride 🌐🚀',
         desc: 'Tangguh beradaptasi dengan kondisi lapangan, berani melangkah mencari tantangan dan solusi teknologi tepat guna.'
     }
 ];
@@ -534,17 +534,23 @@ function openLightboxByIndex(index) {
 
     resetLightboxZoom();
 
+    const showImage = () => {
+        lightboxImg.style.opacity = '1';
+        lightboxImg.style.transform = 'scale(1)';
+    };
+
     // Efek transisi halus saat berganti foto
     lightboxImg.style.opacity = '0';
     lightboxImg.style.transform = 'scale(0.96)';
 
     setTimeout(() => {
+        lightboxImg.onload = showImage;
+        lightboxImg.onerror = showImage;
+        lightboxImg.alt = item.title || "Galeri Foto Arrafly";
         lightboxImg.src = item.src;
-        lightboxImg.alt = "Galeri Foto Arrafly";
-        lightboxImg.onload = () => {
-            lightboxImg.style.opacity = '1';
-            lightboxImg.style.transform = 'scale(1)';
-        };
+        if (lightboxImg.complete && lightboxImg.naturalWidth > 0) {
+            showImage();
+        }
     }, 70);
 
     updateLightboxDots();
@@ -552,6 +558,7 @@ function openLightboxByIndex(index) {
     if (lightboxModal) {
         lightboxModal.classList.add('active');
         document.body.style.overflow = 'hidden';
+        if (window.__lenis) window.__lenis.stop();
     }
     if (typeof lucide !== 'undefined') lucide.createIcons();
     if (typeof playThwipSound === 'function') playThwipSound();
@@ -570,6 +577,7 @@ function prevLightbox(e) {
 function closeLightbox() {
     if (lightboxModal) lightboxModal.classList.remove('active');
     document.body.style.overflow = '';
+    if (window.__lenis) window.__lenis.start();
     resetLightboxZoom();
     if (typeof playThwipSound === 'function') playThwipSound();
 }
